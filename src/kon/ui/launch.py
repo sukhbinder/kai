@@ -11,7 +11,7 @@ from kon import config
 
 from .app import Kon
 
-_LOGO = ["░█░█░█▀█░█▀█", "░█▀▄░█░█░█░█", "░▀░▀░▀▀▀░▀░▀"]
+_LOGO = ["█░█░█▀█░█░", "█▀▄░█▀█░█░", "▀░▀░▀░▀░▀░"]
 
 
 def _format_duration(seconds: float) -> str:

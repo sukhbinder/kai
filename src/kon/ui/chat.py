@@ -195,7 +195,7 @@ class ChatLog(VerticalScroll):
         muted = config.ui.colors.muted
 
         # Logo
-        logo_lines = ("░█░█░█▀█░█▀█", "░█▀▄░█░█░█░█", "░▀░▀░▀▀▀░▀░▀")
+        logo_lines = ("█░█░█▀█░█░", "█▀▄░█▀█░█░", "▀░▀░▀░▀░▀░")
         for i, line in enumerate(logo_lines):
             info_text.append(line, style=accent)
             if i == len(logo_lines) - 1:

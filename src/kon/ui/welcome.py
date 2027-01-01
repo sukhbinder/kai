@@ -4,7 +4,7 @@ from rich.text import Text
 
 from kon import config
 
-_LOGO = ("░█░█░█▀█░█▀█", "░█▀▄░█░█░█░█", "░▀░▀░▀▀▀░▀░▀")
+_LOGO = ("█░█░█▀█░█░", "█▀▄░█▀█░█░", "▀░▀░▀░▀░▀░")
 
 _SHORTCUT_ROWS = (
     (("/", "slash commands"), ("@", "files/dirs"), ("tab", "complete paths"), ("↑/↓", "history")),

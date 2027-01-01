@@ -1,9 +1,9 @@
 > **Kai** is a fork of [Kon](https://github.com/kuutsav/kon) coding agent. It can be installed from PyPI as `kai-coding-agent`.
 
 <pre align="center">
-░█░█░█▀█░█▀█
-░█▀▄░█░█░█░█
-░▀░▀░▀▀▀░▀░▀
+█░█░█▀█░█░
+█▀▄░█▀█░█░
+▀░▀░▀░▀░▀░
 </pre>
 
 <p align="center">Kai - Minimal coding agent harness (fork of Kon)</p>
